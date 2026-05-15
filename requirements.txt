@@ -1,0 +1,8 @@
+# SmartSnippet - 零依赖项目
+# 纯Python标准库实现，无需额外依赖
+# Pure Python standard library implementation, no external dependencies required
+
+# 可选依赖（用于增强功能）
+# Optional dependencies for enhanced features
+# pygments>=2.15.0  # 语法高亮 / Syntax highlighting
+# rich>=13.0.0      # 终端美化 / Terminal beautification
